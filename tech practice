@@ -1,0 +1,37 @@
+# task one 
+# fruits = ("apple", "banana", "cherry", "mango", "banana")
+# len(fruits)
+# print(len(fruits))
+# fruit_list=list(fruits)
+# fruit_list[1]="grape"
+# print(fruit_list)
+# convert_fruit=tuple(fruit_list)
+# print(convert_fruit)
+#task 2
+# colors = ("red", "green", "blue")
+# shapes = ("circle", "square", "triangle")
+# art=colors+shapes
+# print(art)
+# repeat=colors*3
+# print(repeat)
+# print (art)
+# element=("diamond",)
+# art=art+element
+# print(art)
+# task 3
+# marks = (78, 85, 69, 90, 85)
+# highest = max(marks)
+# lowest = min(marks)
+# print( "high:",highest)
+# print("Low:", lowest)
+# count=0
+# for mark in marks:
+#     if mark == 85:
+#         count += 1
+# print("marks occers how many time:"count) 
+# task 4
+# monthly_rainfall = (120, 150, 120, 180, 120, 90, 110, 130, 100, 140, 120, 160)
+# total= 0
+# for rain in monthly_rainfall:
+#     total =total+ rain
+# print("Total annual rainfall:", total, "mm")
